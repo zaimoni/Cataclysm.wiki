@@ -32,10 +32,6 @@ Game singleton setup.
 
 `Confirmed reference	WINDOW* w_open = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	169	19	Cataclysm	Unknown					`
 
-`Confirmed reference	WINDOW* w_death = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1394	20	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1935	14	Cataclysm	Unknown					`
-
 `Confirmed reference	WINDOW* w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1978	14	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_list = newwin(VIEW, MAX_FAC_NAME_SIZE, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	2024	19	Cataclysm	Unknown					`
@@ -165,6 +161,10 @@ Magic constant 51 for the overmap display (the width).  Reasonable case this is 
 `Confirmed reference	WINDOW *newwin(int nlines, int ncols, int begin_y, int begin_x);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\catacurse.h	77	9	Cataclysm	Unknown					`
 
 `Confirmed reference	if (w_terminal == nullptr) w_terminal = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\computer.cpp	105	42	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_death = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1394	20	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1935	14	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w = newwin(10, 20, 8, 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\iuse.cpp	152	15	Cataclysm	Unknown					`
 
