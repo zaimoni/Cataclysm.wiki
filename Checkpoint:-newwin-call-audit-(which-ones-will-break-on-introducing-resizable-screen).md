@@ -22,9 +22,9 @@ Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defens
 
 `Confirmed reference	w_HP = newwin(VIEW - MINIMAP_WIDTH_HEIGHT - STATUS_BAR_HEIGHT, MINIMAP_WIDTH_HEIGHT, MINIMAP_WIDTH_HEIGHT, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	76	9	Cataclysm	Unknown					`
 
-`Confirmed reference	w_moninfo = newwin(MON_INFO_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	78	14	Cataclysm	Unknown					`
+`Confirmed reference	w_moninfo = newwin(MON_INFO_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	78	14	Cataclysm	Unknown`
 
-`Confirmed reference	w_messages = newwin(VIEW - MON_INFO_HEIGHT - STATUS_BAR_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, MON_INFO_HEIGHT, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	80	15	Cataclysm	Unknown					
+`Confirmed reference	w_messages = newwin(VIEW - MON_INFO_HEIGHT - STATUS_BAR_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, MON_INFO_HEIGHT, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	80	15	Cataclysm	Unknown`
 
 `Confirmed reference	w_status = newwin(STATUS_BAR_HEIGHT, PANELX, VIEW - STATUS_BAR_HEIGHT, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	82	13	Cataclysm	Unknown					`
 
@@ -38,12 +38,13 @@ Game singleton setup.
 
 `Confirmed reference	WINDOW* w_info = newwin(VIEW, SCREEN_WIDTH - MAX_FAC_NAME_SIZE, 0, MAX_FAC_NAME_SIZE);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	2025	19	Cataclysm	Unknown					`
 
-`Confirmed reference	WINDOW *w_missions = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	2099	23	Cataclysm	Unknown					`
+`Confirmed reference	WINDOW *w_missions = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	2099	23	Cataclysm	Unknown`
 
-`Confirmed reference	WINDOW* w_look = newwin(VIEW-SEE, SCREEN_WIDTH-(SEE * 2 + 8), SEE, SEE * 2 + 8);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	3866	19	Cataclysm	Unknown					`
+`Confirmed reference	WINDOW* w_look = newwin(VIEW-SEE, SCREEN_WIDTH-(SEE * 2 + 8), SEE, SEE * 2 + 8);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	3866	19	Cataclysm	Unknown`
 
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_pickup(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4055	55	Cataclysm	Unknown					`
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_item_info(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 12, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4056	58	Cataclysm	Unknown					
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_pickup(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4055	55	Cataclysm	Unknown`
+
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_item_info(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 12, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4056	58	Cataclysm	Unknown`
 
 `Confirmed reference	WINDOW *w = newwin(available.size() + 3, 40, 10, 20);    // \todo implied maximum NPCs VIEW-3	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4936	15	Cataclysm	Unknown					`
 
@@ -117,8 +118,6 @@ Magic constant 51 for the overmap display (the width).  Reasonable case this is 
 
 `Confirmed reference	WINDOW* w_target = newwin(SEEY + 1, PANELX - MINIMAP_WIDTH_HEIGHT, SEEY, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\ranged.cpp	507	21	Cataclysm	Unknown					`
 
-`Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\recent_msg.cpp	45	14	Cataclysm	Unknown					`
-
 `Confirmed reference	WINDOW* const w_grid  = newwin(VIEW, SCREEN_WIDTH,  0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	41	26	Cataclysm	Unknown					`
 
 `Confirmed reference	w_mode  = newwin(1, SCREEN_WIDTH, 0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	42	12	Cataclysm	Unknown					`
@@ -171,3 +170,6 @@ Magic constant 51 for the overmap display (the width).  Reasonable case this is 
 `Confirmed reference	WINDOW* w = newwin(10, 20, 8, 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\iuse.cpp	213	15	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w = newwin(radio_height, radio_width, (VIEW - radio_height) / 2, (SCREEN_WIDTH - radio_width) / 2);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\iuse.cpp	866	14	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\recent_msg.cpp	45	14	Cataclysm	Unknown					`
+
