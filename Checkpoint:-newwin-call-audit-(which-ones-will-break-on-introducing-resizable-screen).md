@@ -88,12 +88,6 @@ Game singleton setup.
 
 `Confirmed reference	WINDOW* const w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	732	20	Cataclysm	Unknown					`
 
-`Confirmed reference	WINDOW* w_map = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	1385	18	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_search = newwin(13, 27, 3, 51);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	1386	21	Cataclysm	Unknown					`
-
-Magic constant 51 for the overmap display (the width).  Reasonable case this is where the extra width goes.
-
 `Confirmed reference	WINDOW* w_grid    = newwin(VIEW, SCREEN_WIDTH,  0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1932	22	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_stats   = newwin( 9, VIEW + 1,  2,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1933	22	Cataclysm	Unknown					`
@@ -170,6 +164,12 @@ Magic constant 51 for the overmap display (the width).  Reasonable case this is 
 `Confirmed reference	WINDOW* w = newwin(radio_height, radio_width, (VIEW - radio_height) / 2, (SCREEN_WIDTH - radio_width) / 2);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\iuse.cpp	866	14	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_notes = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	738	20	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_map = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	1385	18	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_search = newwin(13, 27, 3, 51);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	1386	21	Cataclysm	Unknown					`
+
+Magic constant 51 for the overmap display (the width).  Reasonable case this is where the extra width goes.
 
 `Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\recent_msg.cpp	45	14	Cataclysm	Unknown					`
 
