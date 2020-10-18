@@ -52,14 +52,6 @@ Game singleton setup.
 
 `Confirmed reference	d.win = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	100	10	Cataclysm	Unknown					`
 
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_head(newwin(4, SCREEN_WIDTH, 0, 0));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	1573	53	Cataclysm	Unknown					`
-
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_them(newwin(21, SCREEN_WIDTH / 2,  4,  0));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	1574	53	Cataclysm	Unknown					`
-
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_you(newwin(21, SCREEN_WIDTH / 2,  4, SCREEN_WIDTH / 2));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	1575	52	Cataclysm	Unknown					`
-
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_tmp(newwin(3, 21, 1, 30));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	1696	54	Cataclysm	Unknown					`
-
 `Confirmed reference	WINDOW* w = newwin(height, width, 1, 10); // \todo ensure this works even when VIEW<height	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	516	14	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* const w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	732	20	Cataclysm	Unknown					`
@@ -134,6 +126,14 @@ Game singleton setup.
 `Confirmed reference	WINDOW* w = newwin(10, 20, 8, 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\iuse.cpp	213	15	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w = newwin(radio_height, radio_width, (VIEW - radio_height) / 2, (SCREEN_WIDTH - radio_width) / 2);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\iuse.cpp	866	14	Cataclysm	Unknown					`
+
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_head(newwin(4, SCREEN_WIDTH, 0, 0));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	1573	53	Cataclysm	Unknown					`
+
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_them(newwin(21, SCREEN_WIDTH / 2,  4,  0));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	1574	53	Cataclysm	Unknown					`
+
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_you(newwin(21, SCREEN_WIDTH / 2,  4, SCREEN_WIDTH / 2));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	1575	52	Cataclysm	Unknown					`
+
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_tmp(newwin(3, 21, 1, 30));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	1696	54	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w = newwin(3, win_width, 11, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	298	14	Cataclysm	Unknown					`
 
