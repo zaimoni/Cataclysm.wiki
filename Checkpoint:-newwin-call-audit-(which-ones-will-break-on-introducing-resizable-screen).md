@@ -100,18 +100,6 @@ Game singleton setup.
 
 `Confirmed reference	w_list  = newwin(winh23, winw3, winy1 + 1, winx2 + 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	47	15	Cataclysm	Unknown					`
 
-`Confirmed reference	WINDOW* const w_list = newwin(VIEW, 30, 0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	9	25	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* const w_info = newwin(VIEW, 50, 0, 30);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	10	25	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* const w_list = newwin(VIEW, 30, 0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	157	25	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* const w_info = newwin(VIEW, 50, 0, 30);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	158	25	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* const w_list = newwin(VIEW, 30, 0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	298	25	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* const w_info = newwin(VIEW, 50, 0, 30);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	299	25	Cataclysm	Unknown					`
-
 `# Resolved`
 
 `Status	Code	File	Line	Column	Project	Read/Write	Arguments	Kind	Containing Member	Containing Type	Repository`
@@ -173,3 +161,14 @@ Magic constant 51 for the overmap display (the width).  Reasonable case this is 
 
 `Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\recent_msg.cpp	45	14	Cataclysm	Unknown					`
 
+`Confirmed reference	WINDOW* const w_list = newwin(VIEW, 30, 0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	9	25	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* const w_info = newwin(VIEW, 50, 0, 30);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	10	25	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* const w_list = newwin(VIEW, 30, 0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	157	25	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* const w_info = newwin(VIEW, 50, 0, 30);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	158	25	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* const w_list = newwin(VIEW, 30, 0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	298	25	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* const w_info = newwin(VIEW, 50, 0, 30);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	299	25	Cataclysm	Unknown					`
