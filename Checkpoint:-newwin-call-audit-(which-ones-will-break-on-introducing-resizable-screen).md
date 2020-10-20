@@ -2,14 +2,6 @@
 
 `Status	Code	File	Line	Column	Project	Read/Write	Arguments	Kind	Containing Member	Containing Type	Repository`
 
-`Confirmed reference	WINDOW *w_con = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\construction.cpp	240	18	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW *w_head = newwin(TABBED_HEADER_HEIGHT, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\crafting.cpp	683	19	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW *w_data = newwin(CRAFTING_WIN_HEIGHT, SCREEN_WIDTH, TABBED_HEADER_HEIGHT, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\crafting.cpp	684	19	Cataclysm	Unknown					`
-
-These three have a common layout (tabbed header).
-
 `Confirmed reference	WINDOW* w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\defense.cpp	412	14	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\defense.cpp	774	14	Cataclysm	Unknown					`
@@ -108,6 +100,14 @@ Game singleton setup.
 `Confirmed reference	WINDOW *newwin(int nlines, int ncols, int begin_y, int begin_x);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\catacurse.h	77	9	Cataclysm	Unknown					`
 
 `Confirmed reference	if (w_terminal == nullptr) w_terminal = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\computer.cpp	105	42	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW *w_con = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\construction.cpp	240	18	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW *w_head = newwin(TABBED_HEADER_HEIGHT, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\crafting.cpp	683	19	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW *w_data = newwin(CRAFTING_WIN_HEIGHT, SCREEN_WIDTH, TABBED_HEADER_HEIGHT, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\crafting.cpp	684	19	Cataclysm	Unknown					`
+
+These three have a common layout (tabbed header).
 
 `Confirmed reference	WINDOW* w_death = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1394	20	Cataclysm	Unknown					`
 
