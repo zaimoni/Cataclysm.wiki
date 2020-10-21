@@ -72,10 +72,6 @@ Game singleton setup.
 
 `Confirmed reference	WINDOW* const w_grid  = newwin(VIEW, SCREEN_WIDTH,  0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	41	26	Cataclysm	Unknown					`
 
-`Confirmed reference	w_mode  = newwin(1, SCREEN_WIDTH, 0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	42	12	Cataclysm	Unknown					`
-
-`Confirmed reference	w_msg   = newwin(winh1 - 1, SCREEN_WIDTH, 1,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	43	15	Cataclysm	Unknown					`
-
 `Confirmed reference	w_disp  = newwin(winh2, winw1,  winy1 + 1, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	44	15	Cataclysm	Unknown					`
 
 `Confirmed reference	w_parts = newwin(winh2, winw2,  winy1 + 1, winx1 + 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	45	15	Cataclysm	Unknown					`
@@ -160,6 +156,10 @@ These three have a common layout (tabbed header).
 Magic constant 51 for the overmap display (the width).  Reasonable case this is where the extra width goes.
 
 `Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\recent_msg.cpp	45	14	Cataclysm	Unknown					`
+
+`Confirmed reference	w_mode  = newwin(1, SCREEN_WIDTH, 0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	42	12	Cataclysm	Unknown					`
+
+`Confirmed reference	w_msg   = newwin(winh1 - 1, SCREEN_WIDTH, 1,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	43	15	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* const w_list = newwin(VIEW, 30, 0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	9	25	Cataclysm	Unknown					`
 
