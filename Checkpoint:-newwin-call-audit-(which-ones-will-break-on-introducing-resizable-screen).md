@@ -76,10 +76,6 @@ Game singleton setup.
 
 `Confirmed reference	w_parts = newwin(winh2, winw2,  winy1 + 1, winx1 + 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	45	15	Cataclysm	Unknown					`
 
-`Confirmed reference	w_stats = newwin(winh3, winw12, winy2 + 1, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	46	15	Cataclysm	Unknown					`
-
-`Confirmed reference	w_list  = newwin(winh23, winw3, winy1 + 1, winx2 + 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	47	15	Cataclysm	Unknown					`
-
 `# Resolved`
 
 `Status	Code	File	Line	Column	Project	Read/Write	Arguments	Kind	Containing Member	Containing Type	Repository`
@@ -160,6 +156,10 @@ Magic constant 51 for the overmap display (the width).  Reasonable case this is 
 `Confirmed reference	w_mode  = newwin(1, SCREEN_WIDTH, 0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	42	12	Cataclysm	Unknown					`
 
 `Confirmed reference	w_msg   = newwin(winh1 - 1, SCREEN_WIDTH, 1,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	43	15	Cataclysm	Unknown					`
+
+`Confirmed reference	w_stats = newwin(winh3, winw12, winy2 + 1, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	46	15	Cataclysm	Unknown					`
+
+`Confirmed reference	w_list  = newwin(winh23, winw3, winy1 + 1, winx2 + 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	47	15	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* const w_list = newwin(VIEW, 30, 0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\wish.cpp	9	25	Cataclysm	Unknown					`
 
