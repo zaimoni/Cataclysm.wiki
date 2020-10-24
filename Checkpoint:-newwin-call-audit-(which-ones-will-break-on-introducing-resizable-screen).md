@@ -8,10 +8,6 @@
 
 Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defense, tutorial) didn't use the same save directory as the main game
 
-`Confirmed reference	w_terrain = newwin(VIEW, VIEW, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	72	14	Cataclysm	Unknown					`
-
-`Confirmed reference	w_minimap = newwin(MINIMAP_WIDTH_HEIGHT, MINIMAP_WIDTH_HEIGHT, 0, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	74	14	Cataclysm	Unknown					`
-
 `Confirmed reference	w_HP = newwin(VIEW - MINIMAP_WIDTH_HEIGHT - STATUS_BAR_HEIGHT, MINIMAP_WIDTH_HEIGHT, MINIMAP_WIDTH_HEIGHT, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	76	9	Cataclysm	Unknown					`
 
 `Confirmed reference	w_moninfo = newwin(MON_INFO_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	78	14	Cataclysm	Unknown`
@@ -68,8 +64,6 @@ Game singleton setup.
 
 `Confirmed reference	WINDOW *wBio = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	2780	17	Cataclysm	Unknown					`
 
-`Confirmed reference	WINDOW* w_target = newwin(SEEY + 1, PANELX - MINIMAP_WIDTH_HEIGHT, SEEY, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\ranged.cpp	507	21	Cataclysm	Unknown					`
-
 `Confirmed reference	WINDOW* const w_grid  = newwin(VIEW, SCREEN_WIDTH,  0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	41	26	Cataclysm	Unknown					`
 
 `Confirmed reference	w_disp  = newwin(winh2, winw1,  winy1 + 1, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	44	15	Cataclysm	Unknown					`
@@ -100,6 +94,10 @@ Game singleton setup.
 `Confirmed reference	WINDOW *w_data = newwin(CRAFTING_WIN_HEIGHT, SCREEN_WIDTH, TABBED_HEADER_HEIGHT, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\crafting.cpp	684	19	Cataclysm	Unknown					`
 
 These three have a common layout (tabbed header).
+
+`Confirmed reference	w_terrain = newwin(VIEW, VIEW, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	72	14	Cataclysm	Unknown					`
+
+`Confirmed reference	w_minimap = newwin(MINIMAP_WIDTH_HEIGHT, MINIMAP_WIDTH_HEIGHT, 0, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	74	14	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_death = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1394	20	Cataclysm	Unknown					`
 
@@ -150,6 +148,8 @@ These three have a common layout (tabbed header).
 `Confirmed reference	WINDOW* w_search = newwin(13, 27, 3, 51);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	1386	21	Cataclysm	Unknown					`
 
 Magic constant 51 for the overmap display (the width).  Reasonable case this is where the extra width goes.
+
+`Confirmed reference	WINDOW* w_target = newwin(SEEY + 1, PANELX - MINIMAP_WIDTH_HEIGHT, SEEY, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\ranged.cpp	507	21	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\recent_msg.cpp	45	14	Cataclysm	Unknown					`
 
