@@ -40,10 +40,6 @@ Game singleton setup.
 
 `Confirmed reference	d.win = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\npctalk.cpp	100	10	Cataclysm	Unknown					`
 
-`Confirmed reference	WINDOW* w = newwin(height, width, 1, 10); // \todo ensure this works even when VIEW<height	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	516	14	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* const w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	732	20	Cataclysm	Unknown					`
-
 `Confirmed reference	WINDOW* w_grid    = newwin(VIEW, SCREEN_WIDTH,  0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1932	22	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_stats   = newwin( 9, VIEW + 1,  2,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1933	22	Cataclysm	Unknown					`
@@ -135,11 +131,15 @@ These three have a common layout (tabbed header).
 
 `Confirmed reference	WINDOW* w = newwin(height + 1, width, int((VIEW - height) / 2),	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	476	14	Cataclysm	Unknown					`
 
+`Confirmed reference	WINDOW* w = newwin(height, width, 1, 10); // \todo ensure this works even when VIEW<height	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	516	14	Cataclysm	Unknown					`
+
 `Confirmed reference	WINDOW* w = newwin(height + 1, width, 0, int((SCREEN_WIDTH - width) / 2));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	586	14	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w = newwin(height + 1, width, int((VIEW - height) / 2),	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	640	14	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w = newwin(height + 1, width, int((VIEW - height) / 2),	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	695	14	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* const w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\output.cpp	732	20	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_notes = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	738	20	Cataclysm	Unknown					`
 
