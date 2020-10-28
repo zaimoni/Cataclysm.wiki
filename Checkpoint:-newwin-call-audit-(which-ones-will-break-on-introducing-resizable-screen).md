@@ -8,16 +8,6 @@
 
 Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defense, tutorial) didn't use the same save directory as the main game
 
-`Confirmed reference	w_HP = newwin(VIEW - MINIMAP_WIDTH_HEIGHT - STATUS_BAR_HEIGHT, MINIMAP_WIDTH_HEIGHT, MINIMAP_WIDTH_HEIGHT, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	76	9	Cataclysm	Unknown					`
-
-`Confirmed reference	w_moninfo = newwin(MON_INFO_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	78	14	Cataclysm	Unknown`
-
-`Confirmed reference	w_messages = newwin(VIEW - MON_INFO_HEIGHT - STATUS_BAR_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, MON_INFO_HEIGHT, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	80	15	Cataclysm	Unknown`
-
-`Confirmed reference	w_status = newwin(STATUS_BAR_HEIGHT, PANELX, VIEW - STATUS_BAR_HEIGHT, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	82	13	Cataclysm	Unknown					`
-
-Game singleton setup.
-
 `Confirmed reference	WINDOW* w_open = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	169	19	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_look = newwin(VIEW-SEE, SCREEN_WIDTH-(SEE * 2 + 8), SEE, SEE * 2 + 8);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	3866	19	Cataclysm	Unknown`
@@ -94,6 +84,16 @@ These three have a common layout (tabbed header).
 `Confirmed reference	w_terrain = newwin(VIEW, VIEW, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	72	14	Cataclysm	Unknown					`
 
 `Confirmed reference	w_minimap = newwin(MINIMAP_WIDTH_HEIGHT, MINIMAP_WIDTH_HEIGHT, 0, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	74	14	Cataclysm	Unknown					`
+
+`Confirmed reference	w_HP = newwin(VIEW - MINIMAP_WIDTH_HEIGHT - STATUS_BAR_HEIGHT, MINIMAP_WIDTH_HEIGHT, MINIMAP_WIDTH_HEIGHT, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	76	9	Cataclysm	Unknown					`
+
+`Confirmed reference	w_moninfo = newwin(MON_INFO_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	78	14	Cataclysm	Unknown`
+
+`Confirmed reference	w_messages = newwin(VIEW - MON_INFO_HEIGHT - STATUS_BAR_HEIGHT, PANELX - MINIMAP_WIDTH_HEIGHT, MON_INFO_HEIGHT, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	80	15	Cataclysm	Unknown`
+
+`Confirmed reference	w_status = newwin(STATUS_BAR_HEIGHT, PANELX, VIEW - STATUS_BAR_HEIGHT, VIEW);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	82	13	Cataclysm	Unknown					`
+
+Game singleton setup.
 
 `Confirmed reference	WINDOW* w_death = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1394	20	Cataclysm	Unknown					`
 
