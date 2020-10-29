@@ -12,10 +12,6 @@ Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defens
 
 `Confirmed reference	WINDOW* w_look = newwin(VIEW-SEE, SCREEN_WIDTH-(SEE * 2 + 8), SEE, SEE * 2 + 8);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	3866	19	Cataclysm	Unknown`
 
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_pickup(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4055	55	Cataclysm	Unknown`
-
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_item_info(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 12, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4056	58	Cataclysm	Unknown`
-
 `Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_inv(newwin(VIEW, SCREEN_WIDTH, 0, 0));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\inventory_ui.cpp	92	52	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_inv = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\inventory_ui.cpp	152	18	Cataclysm	Unknown					`
@@ -102,6 +98,10 @@ Game singleton setup.
 `Confirmed reference	WINDOW* w_info = newwin(VIEW, SCREEN_WIDTH - MAX_FAC_NAME_SIZE, 0, MAX_FAC_NAME_SIZE);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	2025	19	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW *w_missions = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	2099	23	Cataclysm	Unknown`
+
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_pickup(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4055	55	Cataclysm	Unknown`
+
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_item_info(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 12, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4056	58	Cataclysm	Unknown`
 
 `Confirmed reference	WINDOW *w = newwin(available.size() + 3, 40, 10, 20);    // \todo implied maximum NPCs VIEW-3	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4936	15	Cataclysm	Unknown					`
 
