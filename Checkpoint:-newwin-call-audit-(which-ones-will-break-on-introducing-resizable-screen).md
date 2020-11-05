@@ -8,14 +8,6 @@
 
 Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defense, tutorial) didn't use the same save directory as the main game
 
-`Confirmed reference	WINDOW* w_open = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	169	19	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_look = newwin(VIEW-SEE, SCREEN_WIDTH-(SEE * 2 + 8), SEE, SEE * 2 + 8);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	3866	19	Cataclysm	Unknown`
-
-`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_inv(newwin(VIEW, SCREEN_WIDTH, 0, 0));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\inventory_ui.cpp	92	52	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_inv = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\inventory_ui.cpp	152	18	Cataclysm	Unknown					`
-
 `Confirmed reference	WINDOW* w_ammo = newwin(am.size() + 1, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\item.cpp	944	20	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_grid    = newwin(VIEW, SCREEN_WIDTH,  0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1932	22	Cataclysm	Unknown					`
@@ -83,6 +75,8 @@ These three have a common layout (tabbed header).
 
 Game singleton setup.
 
+`Confirmed reference	WINDOW* w_open = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	169	19	Cataclysm	Unknown					`
+
 `Confirmed reference	WINDOW* w_death = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1394	20	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	1935	14	Cataclysm	Unknown					`
@@ -95,6 +89,8 @@ Game singleton setup.
 
 `Confirmed reference	WINDOW *w_missions = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	2099	23	Cataclysm	Unknown`
 
+`Confirmed reference	WINDOW* w_look = newwin(VIEW-SEE, SCREEN_WIDTH-(SEE * 2 + 8), SEE, SEE * 2 + 8);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	3866	19	Cataclysm	Unknown`
+
 `Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_pickup(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 0, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4055	55	Cataclysm	Unknown`
 
 `Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_item_info(newwin(SEEY, PANELX - MINIMAP_WIDTH_HEIGHT, 12, VIEW + MINIMAP_WIDTH_HEIGHT));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	4056	58	Cataclysm	Unknown`
@@ -103,7 +99,9 @@ Game singleton setup.
 
 `Confirmed reference	WINDOW* tmp = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	6048	16	Cataclysm	Unknown					`
 
-- above is the screen dimensions integrity check -- will have to be updated
+`Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_inv(newwin(VIEW, SCREEN_WIDTH, 0, 0));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\inventory_ui.cpp	92	52	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_inv = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\inventory_ui.cpp	152	18	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w = newwin(10, 20, 8, 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\iuse.cpp	152	15	Cataclysm	Unknown					`
 
