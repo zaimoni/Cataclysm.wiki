@@ -28,8 +28,6 @@ Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defens
 
 `Confirmed reference	WINDOW *w = newwin(VIEW - 3, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	2544	14	Cataclysm	Unknown					`
 
-`Confirmed reference	WINDOW *wBio = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	2780	17	Cataclysm	Unknown					`
-
 `Confirmed reference	WINDOW* const w_grid  = newwin(VIEW, SCREEN_WIDTH,  0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	41	26	Cataclysm	Unknown					`
 
 `Confirmed reference	w_disp  = newwin(winh2, winw1,  winy1 + 1, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	44	15	Cataclysm	Unknown					`
@@ -148,6 +146,8 @@ Game singleton setup.
 `Confirmed reference	WINDOW* w_search = newwin(13, 27, 3, 51);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	1386	21	Cataclysm	Unknown					`
 
 Magic constant 51 for the overmap display (the width).  Reasonable case this is where the extra width goes.
+
+`Confirmed reference	WINDOW *wBio = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	2780	17	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_target = newwin(SEEY + 1, PANELX - MINIMAP_WIDTH_HEIGHT, SEEY, VIEW + MINIMAP_WIDTH_HEIGHT);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\ranged.cpp	507	21	Cataclysm	Unknown					`
 
