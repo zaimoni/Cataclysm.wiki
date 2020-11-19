@@ -2,29 +2,11 @@
 
 `Status	Code	File	Line	Column	Project	Read/Write	Arguments	Kind	Containing Member	Containing Type	Repository`
 
-`Confirmed reference	WINDOW* w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\defense.cpp	412	14	Cataclysm	Unknown					`
-
 `Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\defense.cpp	774	14	Cataclysm	Unknown					`
 
 Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defense, tutorial) didn't use the same save directory as the main game
 
 `Confirmed reference	WINDOW* w_ammo = newwin(am.size() + 1, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\item.cpp	944	20	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_grid    = newwin(VIEW, SCREEN_WIDTH,  0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1932	22	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_stats   = newwin( 9, VIEW + 1,  2,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1933	22	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_encumb  = newwin( 9, VIEW + 1, 12,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1934	22	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_traits  = newwin( 9, VIEW + 1,  2, VIEW + 2);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1935	22	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_effects = newwin( 9, VIEW + 1, 12, VIEW + 2);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1936	22	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_skills  = newwin( 9, VIEW + 1,  2, 2 * VIEW + 4);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1937	22	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_speed   = newwin( 9, VIEW + 1, 12, 2 * VIEW + 4);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1938	22	Cataclysm	Unknown					`
-
-`Confirmed reference	WINDOW* w_info    = newwin( 3, SCREEN_WIDTH, VIEW - 3,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1939	22	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* const w_grid  = newwin(VIEW, SCREEN_WIDTH,  0,    0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\veh_interact.cpp	41	26	Cataclysm	Unknown					`
 
@@ -56,6 +38,8 @@ Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defens
 `Confirmed reference	WINDOW *w_data = newwin(CRAFTING_WIN_HEIGHT, SCREEN_WIDTH, TABBED_HEADER_HEIGHT, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\crafting.cpp	684	19	Cataclysm	Unknown					`
 
 These three have a common layout (tabbed header).
+
+`Confirmed reference	WINDOW* w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\defense.cpp	412	14	Cataclysm	Unknown					`
 
 `Confirmed reference	w_terrain = newwin(VIEW, VIEW, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\game.cpp	72	14	Cataclysm	Unknown					`
 
@@ -144,6 +128,22 @@ Game singleton setup.
 `Confirmed reference	WINDOW* w_search = newwin(13, 27, 3, 51);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\overmap.cpp	1386	21	Cataclysm	Unknown					`
 
 Magic constant 51 for the overmap display (the width).  Reasonable case this is where the extra width goes.
+
+`Confirmed reference	WINDOW* w_grid    = newwin(VIEW, SCREEN_WIDTH,  0,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1932	22	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_stats   = newwin( 9, VIEW + 1,  2,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1933	22	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_encumb  = newwin( 9, VIEW + 1, 12,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1934	22	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_traits  = newwin( 9, VIEW + 1,  2, VIEW + 2);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1935	22	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_effects = newwin( 9, VIEW + 1, 12, VIEW + 2);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1936	22	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_skills  = newwin( 9, VIEW + 1,  2, 2 * VIEW + 4);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1937	22	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_speed   = newwin( 9, VIEW + 1, 12, 2 * VIEW + 4);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1938	22	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_info    = newwin( 3, SCREEN_WIDTH, VIEW - 3,  0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	1939	22	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW *w = newwin(VIEW - 3, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\player.cpp	2544	14	Cataclysm	Unknown					`
 
