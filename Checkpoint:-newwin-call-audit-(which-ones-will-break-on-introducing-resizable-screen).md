@@ -4,7 +4,7 @@
 
 `Confirmed reference	WINDOW *w = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\defense.cpp	774	14	Cataclysm	Unknown					`
 
-Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defense, tutorial) didn't use the same save directory as the main game
+Not analyzed yet (2020-10-08).  It would be convenient if the alternates (defense, tutorial) didn't use the same save directory as the main game.  [2020-11-19: Defense game, unlike the tutorial, cannot save.]
 
 `Confirmed reference	WINDOW* w_ammo = newwin(am.size() + 1, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\item.cpp	944	20	Cataclysm	Unknown					`
 
