@@ -2,8 +2,6 @@
 
 `Status	Code	File	Line	Column	Project	Read/Write	Arguments	Kind	Containing Member	Containing Type	Repository`
 
-`Confirmed reference	WINDOW* w_ammo = newwin(am.size() + 1, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\item.cpp	944	20	Cataclysm	Unknown					`
-
 `# Resolved`
 
 `Status	Code	File	Line	Column	Project	Read/Write	Arguments	Kind	Containing Member	Containing Type	Repository`
@@ -76,6 +74,10 @@ Game singleton setup.
 `Confirmed reference	std::unique_ptr<WINDOW, curses_full_delete> w_inv(newwin(VIEW, SCREEN_WIDTH, 0, 0));	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\inventory_ui.cpp	92	52	Cataclysm	Unknown					`
 
 `Confirmed reference	WINDOW* w_inv = newwin(VIEW, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\inventory_ui.cpp	152	18	Cataclysm	Unknown					`
+
+`Confirmed reference	WINDOW* w_ammo = newwin(am.size() + 1, SCREEN_WIDTH, 0, 0);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\item.cpp	944	20	Cataclysm	Unknown					`
+
+* not really, but breakage mode is mitigated by a larger screen.  List of candidate ammo needs to be scrollable.
 
 `Confirmed reference	WINDOW* w = newwin(10, 20, 8, 1);	C:\CPP_App.Hg\Cataclysm.RB.merge\Cataclysm.MS.Hg\Cataclysm\iuse.cpp	152	15	Cataclysm	Unknown					`
 
