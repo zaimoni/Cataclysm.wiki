@@ -2,4 +2,4 @@ The intent, is that the latest unstable ZIP should be at least as "playable" as 
 
 The 0.2.6 release was within the release window, on May 10 2021.
 
-The originally intended release window for 0.2.7 is August 1 - September 30 2021.  Trunk is intended to be open to high-risk changes through mid-June.
+The originally intended release window for 0.2.7 is August 1 - September 30 2021.  Trunk is intended to be open to high-risk changes through mid-July.
