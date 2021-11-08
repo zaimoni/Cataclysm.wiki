@@ -2,4 +2,7 @@ Commits done by zaimoni should build without error under both Visual Studio/MSVC
 
 MingW64/GCC 8.1.0 was supported through C:Z 0.2.4 (Makefile.Windows), but is no longer supported.
 
-The binary builds uploaded to the releases are done in Visual Studio 2019/MSVC++ .
+The binary builds uploaded to the releases are done in Visual Studio/MSVC++ .
+
+* November 7th 2021 and earlier are Visual Studio 2019.
+* November 8th 2021 and later are Visual Studio 2021.
